@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: #f3f4f6;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #1f2937;
+}
+
+/* Contenedor principal con flexbox */
+.contenedor {
+  display: flex;
+  flex-wrap: wrap; /* permite que las columnas se apilen */
+  gap: 20px; /* espacio uniforme entre columnas */
+}
+
+/* Estilo base de cada columna */
+.columna {
+  background: #e0f2fe;
+  border: 2px solid #0ea5e9;
+  border-radius: 8px;
+  padding: 20px;
+  flex: 100%; /* por defecto ocupa todo el ancho */
+  text-align: center;
+  font-weight: bold;
+}
+
+/* En pantallas medianas o grandes, columnas lado a lado */
+@media (min-width: 768px) {
+  .columna {
+    flex: 1; /* ocupa la mitad del ancho */
+  }
+}
